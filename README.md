@@ -19,6 +19,8 @@ The game was built by Claude Code (Claude Opus 5.6) from this prompt:
 
 > I hear you are good at making games make a space game like freelancer and elite dangerous in three.js with procedural models, sound, etc... and photorealistic graphic
 
+**Build time: 1 hour 19 minutes**, from the prompt to the first finished, playable version, including automated playtesting. A follow-up fix made weapon fire visible, and these screenshots were added afterwards.
+
 ## Run it locally
 
     npm install
